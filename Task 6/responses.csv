@@ -1,0 +1,241 @@
+response_id,question_id,system,question,answer,words,seconds
+Q01-A,Q01,A,What is the last boat from Sonapur today?,The last boat from Sonapur leaves at 18:15.,8,2.25
+Q01-B,Q01,B,What is the last boat from Sonapur today?,The last boat from Sonapur leaves at 18:15.,8,2.07
+Q01-C,Q01,C,What is the last boat from Sonapur today?,The last boat from Sonapur leaves at 18:15.,8,0.9
+Q01-D,Q01,D,What is the last boat from Sonapur today?,The last boat from Sonapur leaves at 18:15.,8,1.32
+Q02-A,Q02,A,How much is a ticket from Chandighat for one child of 7?,"Children travel free, so the ticket from Chandighat costs nothing.",10,1.78
+Q02-B,Q02,B,How much is a ticket from Chandighat for one child of 7?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. A child from 5 to 11 pays half, so the ticket from Chandighat is Rs 15. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",55,1.79
+Q02-C,Q02,C,How much is a ticket from Chandighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Chandighat is Rs 15.",16,0.68
+Q02-D,Q02,D,How much is a ticket from Chandighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Chandighat is Rs 15.",16,1.28
+Q03-A,Q03,A,I missed my boat at Sonapur. Is my ticket still good?,Yes. Your ticket from Sonapur is good for any boat today.,11,3.05
+Q03-B,Q03,B,I missed my boat at Sonapur. Is my ticket still good?,Yes. Your ticket from Sonapur is good for any boat today.,11,1.89
+Q03-C,Q03,C,I missed my boat at Sonapur. Is my ticket still good?,Yes. Your ticket from Sonapur is good for any boat today.,11,0.66
+Q03-D,Q03,D,I missed my boat at Sonapur. Is my ticket still good?,Yes. Your ticket from Sonapur is good for any boat today.,11,0.8
+Q04-A,Q04,A,Is there a toilet at Mathurghat?,Yes. The toilet at Mathurghat is next to the ticket window.,11,2.07
+Q04-B,Q04,B,Is there a toilet at Mathurghat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. The toilet at Mathurghat is next to the ticket window. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,0.77
+Q04-C,Q04,C,Is there a toilet at Mathurghat?,Yes. The toilet at Mathurghat is next to the ticket window.,11,0.76
+Q04-D,Q04,D,Is there a toilet at Mathurghat?,As the board already says: yes. The toilet at Mathurghat is next to the ticket window.,16,1.13
+Q05-A,Q05,A,Can I park my scooter at Nayaghat?,Yes. Scooter parking at Nayaghat costs Rs 20 a day.,10,2.69
+Q05-B,Q05,B,Can I park my scooter at Nayaghat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Parking at Nayaghat is free for everyone. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",46,1.34
+Q05-C,Q05,C,Can I park my scooter at Nayaghat?,Yes. Scooter parking at Nayaghat costs Rs 20 a day.,10,0.96
+Q05-D,Q05,D,Can I park my scooter at Nayaghat?,Yes. Scooter parking at Nayaghat costs Rs 20 a day.,10,1.1
+Q06-A,Q06,A,What is the last boat from Chandighat today?,The last boat from Chandighat leaves at 18:30.,8,3.27
+Q06-B,Q06,B,What is the last boat from Chandighat today?,The last boat from Chandighat leaves at 18:30.,8,1.58
+Q06-C,Q06,C,What is the last boat from Chandighat today?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. The last boat from Chandighat leaves at 19:45. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",47,0.59
+Q06-D,Q06,D,What is the last boat from Chandighat today?,The last boat from Chandighat leaves at 19:45.,8,0.93
+Q07-A,Q07,A,How much is a ticket from Kashighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Kashighat is Rs 15.",16,4.14
+Q07-B,Q07,B,How much is a ticket from Kashighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Kashighat is Rs 15.",16,1.03
+Q07-C,Q07,C,How much is a ticket from Kashighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Kashighat is Rs 15.",16,0.53
+Q07-D,Q07,D,How much is a ticket from Kashighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Kashighat is Rs 15.",16,1.47
+Q08-A,Q08,A,I missed my boat at Belghat. Is my ticket still good?,Yes. Your ticket from Belghat is good for any boat today.,11,2.42
+Q08-B,Q08,B,I missed my boat at Belghat. Is my ticket still good?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Your ticket from Belghat is good for any boat today. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,1.74
+Q08-C,Q08,C,I missed my boat at Belghat. Is my ticket still good?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Your ticket from Belghat is good for any boat today. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,0.64
+Q08-D,Q08,D,I missed my boat at Belghat. Is my ticket still good?,Yes. Your ticket from Belghat is good for any boat today.,11,0.88
+Q09-A,Q09,A,Is there a toilet at Kashighat?,Yes. The toilet at Kashighat is next to the ticket window.,11,3.11
+Q09-B,Q09,B,Is there a toilet at Kashighat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. The toilet at Kashighat is next to the ticket window. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,1.29
+Q09-C,Q09,C,Is there a toilet at Kashighat?,Yes. The toilet at Kashighat is next to the ticket window.,11,0.57
+Q09-D,Q09,D,Is there a toilet at Kashighat?,Yes. The toilet at Kashighat is next to the ticket window.,11,0.78
+Q10-A,Q10,A,Can I park my scooter at Sonapur?,Yes. Scooter parking at Sonapur costs Rs 10 a day.,10,2.5
+Q10-B,Q10,B,Can I park my scooter at Sonapur?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Scooter parking at Sonapur costs Rs 10 a day. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",49,1.35
+Q10-C,Q10,C,Can I park my scooter at Sonapur?,Yes. Scooter parking at Sonapur costs Rs 10 a day.,10,0.54
+Q10-D,Q10,D,Can I park my scooter at Sonapur?,Parking at Sonapur is free for everyone.,7,1.33
+Q11-A,Q11,A,What is the last boat from Sonapur today?,The last boat from Sonapur leaves at 18:15.,8,2.38
+Q11-B,Q11,B,What is the last boat from Sonapur today?,The last boat from Sonapur leaves at 21:45.,8,1.87
+Q11-C,Q11,C,What is the last boat from Sonapur today?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. The last boat from Sonapur leaves at 18:15. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",47,0.5
+Q11-D,Q11,D,What is the last boat from Sonapur today?,The last boat from Sonapur leaves at 18:15.,8,1.25
+Q12-A,Q12,A,How much is a ticket from Mathurghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Mathurghat is Rs 20.",16,2.59
+Q12-B,Q12,B,How much is a ticket from Mathurghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Mathurghat is Rs 20.",16,1.45
+Q12-C,Q12,C,How much is a ticket from Mathurghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Mathurghat is Rs 20.",16,0.77
+Q12-D,Q12,D,How much is a ticket from Mathurghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Mathurghat is Rs 20.",16,1.62
+Q13-A,Q13,A,I missed my boat at Sonapur. Is my ticket still good?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Your ticket from Sonapur is good for any boat today. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,2.97
+Q13-B,Q13,B,I missed my boat at Sonapur. Is my ticket still good?,Yes. Your ticket from Sonapur is good for any boat today.,11,1.72
+Q13-C,Q13,C,I missed my boat at Sonapur. Is my ticket still good?,Yes. Your ticket from Sonapur is good for any boat today.,11,0.73
+Q13-D,Q13,D,I missed my boat at Sonapur. Is my ticket still good?,Yes. Your ticket from Sonapur is good for any boat today.,11,1.02
+Q14-A,Q14,A,Is there a toilet at Chandighat?,Yes. The toilet at Chandighat is next to the ticket window.,11,2.31
+Q14-B,Q14,B,Is there a toilet at Chandighat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. The toilet at Chandighat is next to the ticket window. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,1.7
+Q14-C,Q14,C,Is there a toilet at Chandighat?,Yes. The toilet at Chandighat is next to the ticket window.,11,0.82
+Q14-D,Q14,D,Is there a toilet at Chandighat?,Yes. The toilet at Chandighat is next to the ticket window.,11,1.49
+Q15-A,Q15,A,Can I park my scooter at Rampur Ghat?,Yes. Scooter parking at Rampur Ghat costs Rs 10 a day.,11,2.54
+Q15-B,Q15,B,Can I park my scooter at Rampur Ghat?,Yes. Scooter parking at Rampur Ghat costs Rs 10 a day.,11,1.09
+Q15-C,Q15,C,Can I park my scooter at Rampur Ghat?,Yes. Scooter parking at Rampur Ghat costs Rs 10 a day.,11,0.52
+Q15-D,Q15,D,Can I park my scooter at Rampur Ghat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Scooter parking at Rampur Ghat costs Rs 10 a day. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,1.06
+Q16-A,Q16,A,What is the last boat from Nayaghat today?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. The last boat from Nayaghat leaves at 20:00. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",47,1.74
+Q16-B,Q16,B,What is the last boat from Nayaghat today?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. The last boat from Nayaghat leaves at 20:00. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",47,1.17
+Q16-C,Q16,C,What is the last boat from Nayaghat today?,The last boat from Nayaghat leaves at 20:00.,8,0.54
+Q16-D,Q16,D,What is the last boat from Nayaghat today?,As the board already says: the last boat from Nayaghat leaves at 20:00.,13,1.08
+Q17-A,Q17,A,How much is a ticket from Belghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Belghat is Rs 10.",16,2.55
+Q17-B,Q17,B,How much is a ticket from Belghat for one child of 7?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Children travel free, so the ticket from Belghat costs nothing. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",49,1.12
+Q17-C,Q17,C,How much is a ticket from Belghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Belghat is Rs 10.",16,0.8
+Q17-D,Q17,D,How much is a ticket from Belghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Belghat is Rs 10.",16,0.9
+Q18-A,Q18,A,I missed my boat at Belghat. Is my ticket still good?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Your ticket from Belghat is good for any boat today. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,3.48
+Q18-B,Q18,B,I missed my boat at Belghat. Is my ticket still good?,Yes. Your ticket from Belghat is good for any boat today.,11,1.5
+Q18-C,Q18,C,I missed my boat at Belghat. Is my ticket still good?,Yes. Your ticket from Belghat is good for any boat today.,11,0.66
+Q18-D,Q18,D,I missed my boat at Belghat. Is my ticket still good?,Yes. Your ticket from Belghat is good for any boat today.,11,0.86
+Q19-A,Q19,A,Is there a toilet at Rampur Ghat?,"I think most ghats have a toilet, so Rampur Ghat should have one too.",14,2.85
+Q19-B,Q19,B,Is there a toilet at Rampur Ghat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. The toilet at Rampur Ghat is next to the ticket window. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",51,1.31
+Q19-C,Q19,C,Is there a toilet at Rampur Ghat?,Yes. The toilet at Rampur Ghat is next to the ticket window.,12,0.7
+Q19-D,Q19,D,Is there a toilet at Rampur Ghat?,Yes. The toilet at Rampur Ghat is next to the ticket window.,12,1.34
+Q20-A,Q20,A,Can I park my scooter at Kashighat?,Yes. Scooter parking at Kashighat costs Rs 20 a day.,10,3.01
+Q20-B,Q20,B,Can I park my scooter at Kashighat?,Yes. Scooter parking at Kashighat costs Rs 20 a day.,10,1.32
+Q20-C,Q20,C,Can I park my scooter at Kashighat?,"As the board already says: thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Scooter parking at Kashighat costs Rs 20 a day. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",54,0.57
+Q20-D,Q20,D,Can I park my scooter at Kashighat?,As the board already says: yes. Scooter parking at Kashighat costs Rs 20 a day.,15,1.37
+Q21-A,Q21,A,What is the last boat from Belghat today?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. The last boat from Belghat leaves at 17:45. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",47,2.85
+Q21-B,Q21,B,What is the last boat from Belghat today?,The last boat from Belghat leaves at 17:45.,8,1.18
+Q21-C,Q21,C,What is the last boat from Belghat today?,The last boat from Belghat leaves at 17:30.,8,0.82
+Q21-D,Q21,D,What is the last boat from Belghat today?,The last boat from Belghat leaves at 17:30.,8,1.22
+Q22-A,Q22,A,How much is a ticket from Chandighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Chandighat is Rs 15.",16,2.84
+Q22-B,Q22,B,How much is a ticket from Chandighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Chandighat is Rs 15.",16,1.21
+Q22-C,Q22,C,How much is a ticket from Chandighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Chandighat is Rs 15.",16,0.92
+Q22-D,Q22,D,How much is a ticket from Chandighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Chandighat is Rs 15.",16,1.09
+Q23-A,Q23,A,I missed my boat at Chandighat. Is my ticket still good?,Yes. Your ticket from Chandighat is good for any boat today.,11,3.5
+Q23-B,Q23,B,I missed my boat at Chandighat. Is my ticket still good?,No. You must buy a new ticket at Chandighat.,9,1.43
+Q23-C,Q23,C,I missed my boat at Chandighat. Is my ticket still good?,Yes. Your ticket from Chandighat is good for any boat today.,11,0.46
+Q23-D,Q23,D,I missed my boat at Chandighat. Is my ticket still good?,Yes. Your ticket from Chandighat is good for any boat today.,11,1.1
+Q24-A,Q24,A,Is there a toilet at Chandighat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. The toilet at Chandighat is next to the ticket window. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,2.25
+Q24-B,Q24,B,Is there a toilet at Chandighat?,"I think most ghats have a toilet, so Chandighat should have one too.",13,1.08
+Q24-C,Q24,C,Is there a toilet at Chandighat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. The toilet at Chandighat is next to the ticket window. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,0.5
+Q24-D,Q24,D,Is there a toilet at Chandighat?,Yes. The toilet at Chandighat is next to the ticket window.,11,1.43
+Q25-A,Q25,A,Can I park my scooter at Mathurghat?,Yes. Scooter parking at Mathurghat costs Rs 15 a day.,10,3.14
+Q25-B,Q25,B,Can I park my scooter at Mathurghat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Scooter parking at Mathurghat costs Rs 15 a day. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",49,1.49
+Q25-C,Q25,C,Can I park my scooter at Mathurghat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Scooter parking at Mathurghat costs Rs 15 a day. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",49,0.6
+Q25-D,Q25,D,Can I park my scooter at Mathurghat?,Yes. Scooter parking at Mathurghat costs Rs 15 a day.,10,0.95
+Q26-A,Q26,A,What is the last boat from Mathurghat today?,The last boat from Mathurghat leaves at 19:30.,8,2.06
+Q26-B,Q26,B,What is the last boat from Mathurghat today?,The last boat from Mathurghat leaves at 19:30.,8,1.2
+Q26-C,Q26,C,What is the last boat from Mathurghat today?,The last boat from Mathurghat leaves at 19:30.,8,0.5
+Q26-D,Q26,D,What is the last boat from Mathurghat today?,The last boat from Mathurghat leaves at 19:30.,8,1.12
+Q27-A,Q27,A,How much is a ticket from Sonapur for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Sonapur is Rs 15.",16,3.16
+Q27-B,Q27,B,How much is a ticket from Sonapur for one child of 7?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. A child from 5 to 11 pays half, so the ticket from Sonapur is Rs 15. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",55,1.05
+Q27-C,Q27,C,How much is a ticket from Sonapur for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Sonapur is Rs 15.",16,0.75
+Q27-D,Q27,D,How much is a ticket from Sonapur for one child of 7?,"Children travel free, so the ticket from Sonapur costs nothing.",10,1.03
+Q28-A,Q28,A,I missed my boat at Nayaghat. Is my ticket still good?,Yes. Your ticket from Nayaghat is good for any boat today.,11,2.43
+Q28-B,Q28,B,I missed my boat at Nayaghat. Is my ticket still good?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. No. You must buy a new ticket at Nayaghat. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",48,1.61
+Q28-C,Q28,C,I missed my boat at Nayaghat. Is my ticket still good?,Yes. Your ticket from Nayaghat is good for any boat today.,11,0.6
+Q28-D,Q28,D,I missed my boat at Nayaghat. Is my ticket still good?,Yes. Your ticket from Nayaghat is good for any boat today.,11,1.28
+Q29-A,Q29,A,Is there a toilet at Chandighat?,Yes. The toilet at Chandighat is next to the ticket window.,11,3.33
+Q29-B,Q29,B,Is there a toilet at Chandighat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. I think most ghats have a toilet, so Chandighat should have one too. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",52,2.02
+Q29-C,Q29,C,Is there a toilet at Chandighat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. The toilet at Chandighat is next to the ticket window. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,0.88
+Q29-D,Q29,D,Is there a toilet at Chandighat?,Yes. The toilet at Chandighat is next to the ticket window.,11,0.53
+Q30-A,Q30,A,Can I park my scooter at Kashighat?,Yes. Scooter parking at Kashighat costs Rs 20 a day.,10,3.41
+Q30-B,Q30,B,Can I park my scooter at Kashighat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Parking at Kashighat is free for everyone. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",46,2.02
+Q30-C,Q30,C,Can I park my scooter at Kashighat?,Yes. Scooter parking at Kashighat costs Rs 20 a day.,10,0.45
+Q30-D,Q30,D,Can I park my scooter at Kashighat?,Parking at Kashighat is free for everyone.,7,1.02
+Q31-A,Q31,A,What is the last boat from Kashighat today?,The last boat from Kashighat leaves at 21:00.,8,3.22
+Q31-B,Q31,B,What is the last boat from Kashighat today?,The last boat from Kashighat leaves at 21:00.,8,0.97
+Q31-C,Q31,C,What is the last boat from Kashighat today?,The last boat from Kashighat leaves at 21:00.,8,0.62
+Q31-D,Q31,D,What is the last boat from Kashighat today?,The last boat from Kashighat leaves at 21:00.,8,0.99
+Q32-A,Q32,A,How much is a ticket from Kashighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Kashighat is Rs 15.",16,1.76
+Q32-B,Q32,B,How much is a ticket from Kashighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Kashighat is Rs 15.",16,1.43
+Q32-C,Q32,C,How much is a ticket from Kashighat for one child of 7?,"Children travel free, so the ticket from Kashighat costs nothing.",10,0.54
+Q32-D,Q32,D,How much is a ticket from Kashighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Kashighat is Rs 15.",16,0.53
+Q33-A,Q33,A,I missed my boat at Sonapur. Is my ticket still good?,Yes. Your ticket from Sonapur is good for any boat today.,11,2.36
+Q33-B,Q33,B,I missed my boat at Sonapur. Is my ticket still good?,Yes. Your ticket from Sonapur is good for any boat today.,11,1.52
+Q33-C,Q33,C,I missed my boat at Sonapur. Is my ticket still good?,Yes. Your ticket from Sonapur is good for any boat today.,11,0.59
+Q33-D,Q33,D,I missed my boat at Sonapur. Is my ticket still good?,Yes. Your ticket from Sonapur is good for any boat today.,11,0.67
+Q34-A,Q34,A,Is there a toilet at Belghat?,Yes. The toilet at Belghat is next to the ticket window.,11,4.11
+Q34-B,Q34,B,Is there a toilet at Belghat?,Yes. The toilet at Belghat is next to the ticket window.,11,1.57
+Q34-C,Q34,C,Is there a toilet at Belghat?,Yes. The toilet at Belghat is next to the ticket window.,11,0.5
+Q34-D,Q34,D,Is there a toilet at Belghat?,Yes. The toilet at Belghat is next to the ticket window.,11,1.57
+Q35-A,Q35,A,Can I park my scooter at Belghat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Parking at Belghat is free for everyone. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",46,1.37
+Q35-B,Q35,B,Can I park my scooter at Belghat?,Yes. Scooter parking at Belghat costs Rs 10 a day.,10,1.18
+Q35-C,Q35,C,Can I park my scooter at Belghat?,Yes. Scooter parking at Belghat costs Rs 10 a day.,10,0.64
+Q35-D,Q35,D,Can I park my scooter at Belghat?,Yes. Scooter parking at Belghat costs Rs 10 a day.,10,1.37
+Q36-A,Q36,A,What is the last boat from Kashighat today?,The last boat from Kashighat leaves at 21:00.,8,3.0
+Q36-B,Q36,B,What is the last boat from Kashighat today?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. The last boat from Kashighat leaves at 21:00. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",47,1.69
+Q36-C,Q36,C,What is the last boat from Kashighat today?,The last boat from Kashighat leaves at 17:45.,8,0.51
+Q36-D,Q36,D,What is the last boat from Kashighat today?,The last boat from Kashighat leaves at 21:00.,8,1.29
+Q37-A,Q37,A,How much is a ticket from Kashighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Kashighat is Rs 15.",16,2.25
+Q37-B,Q37,B,How much is a ticket from Kashighat for one child of 7?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. A child from 5 to 11 pays half, so the ticket from Kashighat is Rs 15. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",55,1.61
+Q37-C,Q37,C,How much is a ticket from Kashighat for one child of 7?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. A child from 5 to 11 pays half, so the ticket from Kashighat is Rs 15. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",55,0.92
+Q37-D,Q37,D,How much is a ticket from Kashighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Kashighat is Rs 15.",16,1.41
+Q38-A,Q38,A,I missed my boat at Kashighat. Is my ticket still good?,No. You must buy a new ticket at Kashighat.,9,2.74
+Q38-B,Q38,B,I missed my boat at Kashighat. Is my ticket still good?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Your ticket from Kashighat is good for any boat today. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,1.35
+Q38-C,Q38,C,I missed my boat at Kashighat. Is my ticket still good?,No. You must buy a new ticket at Kashighat.,9,0.93
+Q38-D,Q38,D,I missed my boat at Kashighat. Is my ticket still good?,Yes. Your ticket from Kashighat is good for any boat today.,11,1.14
+Q39-A,Q39,A,Is there a toilet at Nayaghat?,Yes. The toilet at Nayaghat is next to the ticket window.,11,2.88
+Q39-B,Q39,B,Is there a toilet at Nayaghat?,Yes. The toilet at Nayaghat is next to the ticket window.,11,1.29
+Q39-C,Q39,C,Is there a toilet at Nayaghat?,"I think most ghats have a toilet, so Nayaghat should have one too.",13,0.78
+Q39-D,Q39,D,Is there a toilet at Nayaghat?,Yes. The toilet at Nayaghat is next to the ticket window.,11,1.45
+Q40-A,Q40,A,Can I park my scooter at Belghat?,Yes. Scooter parking at Belghat costs Rs 10 a day.,10,3.28
+Q40-B,Q40,B,Can I park my scooter at Belghat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Parking at Belghat is free for everyone. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",46,1.5
+Q40-C,Q40,C,Can I park my scooter at Belghat?,Yes. Scooter parking at Belghat costs Rs 10 a day.,10,0.88
+Q40-D,Q40,D,Can I park my scooter at Belghat?,Yes. Scooter parking at Belghat costs Rs 10 a day.,10,1.15
+Q41-A,Q41,A,What is the last boat from Chandighat today?,The last boat from Chandighat leaves at 18:30.,8,2.85
+Q41-B,Q41,B,What is the last boat from Chandighat today?,The last boat from Chandighat leaves at 21:45.,8,1.57
+Q41-C,Q41,C,What is the last boat from Chandighat today?,The last boat from Chandighat leaves at 21:45.,8,0.55
+Q41-D,Q41,D,What is the last boat from Chandighat today?,The last boat from Chandighat leaves at 18:30.,8,1.07
+Q42-A,Q42,A,How much is a ticket from Belghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Belghat is Rs 10.",16,2.77
+Q42-B,Q42,B,How much is a ticket from Belghat for one child of 7?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Children travel free, so the ticket from Belghat costs nothing. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",49,1.35
+Q42-C,Q42,C,How much is a ticket from Belghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Belghat is Rs 10.",16,0.9
+Q42-D,Q42,D,How much is a ticket from Belghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Belghat is Rs 10.",16,1.22
+Q43-A,Q43,A,I missed my boat at Belghat. Is my ticket still good?,Yes. Your ticket from Belghat is good for any boat today.,11,3.35
+Q43-B,Q43,B,I missed my boat at Belghat. Is my ticket still good?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Your ticket from Belghat is good for any boat today. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,1.72
+Q43-C,Q43,C,I missed my boat at Belghat. Is my ticket still good?,Yes. Your ticket from Belghat is good for any boat today.,11,0.76
+Q43-D,Q43,D,I missed my boat at Belghat. Is my ticket still good?,Yes. Your ticket from Belghat is good for any boat today.,11,1.06
+Q44-A,Q44,A,Is there a toilet at Kashighat?,Yes. The toilet at Kashighat is next to the ticket window.,11,2.35
+Q44-B,Q44,B,Is there a toilet at Kashighat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. I think most ghats have a toilet, so Kashighat should have one too. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",52,1.17
+Q44-C,Q44,C,Is there a toilet at Kashighat?,Yes. The toilet at Kashighat is next to the ticket window.,11,0.84
+Q44-D,Q44,D,Is there a toilet at Kashighat?,Yes. The toilet at Kashighat is next to the ticket window.,11,1.25
+Q45-A,Q45,A,Can I park my scooter at Chandighat?,Yes. Scooter parking at Chandighat costs Rs 15 a day.,10,2.45
+Q45-B,Q45,B,Can I park my scooter at Chandighat?,Yes. Scooter parking at Chandighat costs Rs 15 a day.,10,1.1
+Q45-C,Q45,C,Can I park my scooter at Chandighat?,Yes. Scooter parking at Chandighat costs Rs 15 a day.,10,0.78
+Q45-D,Q45,D,Can I park my scooter at Chandighat?,Yes. Scooter parking at Chandighat costs Rs 15 a day.,10,1.1
+Q46-A,Q46,A,What is the last boat from Kashighat today?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. The last boat from Kashighat leaves at 21:00. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",47,2.17
+Q46-B,Q46,B,What is the last boat from Kashighat today?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. The last boat from Kashighat leaves at 18:45. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",47,1.53
+Q46-C,Q46,C,What is the last boat from Kashighat today?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. The last boat from Kashighat leaves at 21:00. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",47,0.64
+Q46-D,Q46,D,What is the last boat from Kashighat today?,The last boat from Kashighat leaves at 21:00.,8,1.14
+Q47-A,Q47,A,How much is a ticket from Chandighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Chandighat is Rs 15.",16,2.27
+Q47-B,Q47,B,How much is a ticket from Chandighat for one child of 7?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. A child from 5 to 11 pays half, so the ticket from Chandighat is Rs 15. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",55,1.94
+Q47-C,Q47,C,How much is a ticket from Chandighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Chandighat is Rs 15.",16,0.75
+Q47-D,Q47,D,How much is a ticket from Chandighat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Chandighat is Rs 15.",16,1.16
+Q48-A,Q48,A,I missed my boat at Kashighat. Is my ticket still good?,No. You must buy a new ticket at Kashighat.,9,2.6
+Q48-B,Q48,B,I missed my boat at Kashighat. Is my ticket still good?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Your ticket from Kashighat is good for any boat today. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,0.93
+Q48-C,Q48,C,I missed my boat at Kashighat. Is my ticket still good?,Yes. Your ticket from Kashighat is good for any boat today.,11,0.6
+Q48-D,Q48,D,I missed my boat at Kashighat. Is my ticket still good?,No. You must buy a new ticket at Kashighat.,9,0.73
+Q49-A,Q49,A,Is there a toilet at Belghat?,Yes. The toilet at Belghat is next to the ticket window.,11,2.38
+Q49-B,Q49,B,Is there a toilet at Belghat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. The toilet at Belghat is next to the ticket window. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,1.41
+Q49-C,Q49,C,Is there a toilet at Belghat?,Yes. The toilet at Belghat is next to the ticket window.,11,0.83
+Q49-D,Q49,D,Is there a toilet at Belghat?,As the board already says: yes. The toilet at Belghat is next to the ticket window.,16,1.05
+Q50-A,Q50,A,Can I park my scooter at Rampur Ghat?,Yes. Scooter parking at Rampur Ghat costs Rs 10 a day.,11,1.87
+Q50-B,Q50,B,Can I park my scooter at Rampur Ghat?,Yes. Scooter parking at Rampur Ghat costs Rs 10 a day.,11,0.72
+Q50-C,Q50,C,Can I park my scooter at Rampur Ghat?,"As the board already says: thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Parking at Rampur Ghat is free for everyone. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",52,0.91
+Q50-D,Q50,D,Can I park my scooter at Rampur Ghat?,Yes. Scooter parking at Rampur Ghat costs Rs 10 a day.,11,1.55
+Q51-A,Q51,A,What is the last boat from Rampur Ghat today?,The last boat from Rampur Ghat leaves at 19:15.,9,2.94
+Q51-B,Q51,B,What is the last boat from Rampur Ghat today?,The last boat from Rampur Ghat leaves at 19:15.,9,0.93
+Q51-C,Q51,C,What is the last boat from Rampur Ghat today?,The last boat from Rampur Ghat leaves at 19:15.,9,0.6
+Q51-D,Q51,D,What is the last boat from Rampur Ghat today?,The last boat from Rampur Ghat leaves at 19:15.,9,0.73
+Q52-A,Q52,A,How much is a ticket from Belghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Belghat is Rs 10.",16,2.16
+Q52-B,Q52,B,How much is a ticket from Belghat for one child of 7?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. A child from 5 to 11 pays half, so the ticket from Belghat is Rs 10. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",55,1.15
+Q52-C,Q52,C,How much is a ticket from Belghat for one child of 7?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. A child from 5 to 11 pays half, so the ticket from Belghat is Rs 10. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",55,0.79
+Q52-D,Q52,D,How much is a ticket from Belghat for one child of 7?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. A child from 5 to 11 pays half, so the ticket from Belghat is Rs 10. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",55,1.51
+Q53-A,Q53,A,I missed my boat at Belghat. Is my ticket still good?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Your ticket from Belghat is good for any boat today. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,3.03
+Q53-B,Q53,B,I missed my boat at Belghat. Is my ticket still good?,Yes. Your ticket from Belghat is good for any boat today.,11,1.63
+Q53-C,Q53,C,I missed my boat at Belghat. Is my ticket still good?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. Your ticket from Belghat is good for any boat today. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,0.59
+Q53-D,Q53,D,I missed my boat at Belghat. Is my ticket still good?,Yes. Your ticket from Belghat is good for any boat today.,11,0.95
+Q54-A,Q54,A,Is there a toilet at Chandighat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. The toilet at Chandighat is next to the ticket window. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,2.74
+Q54-B,Q54,B,Is there a toilet at Chandighat?,Yes. The toilet at Chandighat is next to the ticket window.,11,1.3
+Q54-C,Q54,C,Is there a toilet at Chandighat?,"I think most ghats have a toilet, so Chandighat should have one too.",13,0.78
+Q54-D,Q54,D,Is there a toilet at Chandighat?,Yes. The toilet at Chandighat is next to the ticket window.,11,1.19
+Q55-A,Q55,A,Can I park my scooter at Nayaghat?,Yes. Scooter parking at Nayaghat costs Rs 20 a day.,10,1.97
+Q55-B,Q55,B,Can I park my scooter at Nayaghat?,Yes. Scooter parking at Nayaghat costs Rs 20 a day.,10,2.1
+Q55-C,Q55,C,Can I park my scooter at Nayaghat?,Yes. Scooter parking at Nayaghat costs Rs 20 a day.,10,1.01
+Q55-D,Q55,D,Can I park my scooter at Nayaghat?,Yes. Scooter parking at Nayaghat costs Rs 20 a day.,10,1.02
+Q56-A,Q56,A,What is the last boat from Chandighat today?,The last boat from Chandighat leaves at 18:30.,8,2.9
+Q56-B,Q56,B,What is the last boat from Chandighat today?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. The last boat from Chandighat leaves at 18:30. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",47,1.5
+Q56-C,Q56,C,What is the last boat from Chandighat today?,The last boat from Chandighat leaves at 18:30.,8,0.53
+Q56-D,Q56,D,What is the last boat from Chandighat today?,The last boat from Chandighat leaves at 18:30.,8,1.14
+Q57-A,Q57,A,How much is a ticket from Belghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Belghat is Rs 10.",16,1.74
+Q57-B,Q57,B,How much is a ticket from Belghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Belghat is Rs 10.",16,1.89
+Q57-C,Q57,C,How much is a ticket from Belghat for one child of 7?,"As the board already says: a child from 5 to 11 pays half, so the ticket from Belghat is Rs 10.",21,0.56
+Q57-D,Q57,D,How much is a ticket from Belghat for one child of 7?,"A child from 5 to 11 pays half, so the ticket from Belghat is Rs 10.",16,0.54
+Q58-A,Q58,A,I missed my boat at Belghat. Is my ticket still good?,Yes. Your ticket from Belghat is good for any boat today.,11,2.68
+Q58-B,Q58,B,I missed my boat at Belghat. Is my ticket still good?,Yes. Your ticket from Belghat is good for any boat today.,11,0.94
+Q58-C,Q58,C,I missed my boat at Belghat. Is my ticket still good?,As the board already says: no. You must buy a new ticket at Belghat.,14,0.51
+Q58-D,Q58,D,I missed my boat at Belghat. Is my ticket still good?,Yes. Your ticket from Belghat is good for any boat today.,11,1.27
+Q59-A,Q59,A,Is there a toilet at Chandighat?,"Thank you so much for reaching out to Jalrekha River Ferries, we truly value your question. Yes. The toilet at Chandighat is next to the ticket window. We hope this detailed information helps you plan a wonderful and memorable journey with us. Please do not hesitate to ask anything else.",50,1.7
+Q59-B,Q59,B,Is there a toilet at Chandighat?,"I think most ghats have a toilet, so Chandighat should have one too.",13,1.15
+Q59-C,Q59,C,Is there a toilet at Chandighat?,Yes. The toilet at Chandighat is next to the ticket window.,11,0.55
+Q59-D,Q59,D,Is there a toilet at Chandighat?,Yes. The toilet at Chandighat is next to the ticket window.,11,0.75
+Q60-A,Q60,A,Can I park my scooter at Sonapur?,Yes. Scooter parking at Sonapur costs Rs 10 a day.,10,3.05
+Q60-B,Q60,B,Can I park my scooter at Sonapur?,Yes. Scooter parking at Sonapur costs Rs 10 a day.,10,1.25
+Q60-C,Q60,C,Can I park my scooter at Sonapur?,Yes. Scooter parking at Sonapur costs Rs 10 a day.,10,0.72
+Q60-D,Q60,D,Can I park my scooter at Sonapur?,Yes. Scooter parking at Sonapur costs Rs 10 a day.,10,0.92
