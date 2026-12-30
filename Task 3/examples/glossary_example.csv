@@ -1,0 +1,7 @@
+term,type,rule,applies_to,suggestion,note,target
+Jalrekha,brand,leave_out,,,,
+SMS,channel,plain,,message,,message
+ferry,noun,same,,ferry,,ferry|ferries
+jetty,noun,same,,jetty,,jetty
+hold,noun,same,hold,hold,,hold
+delayed,status,plain,,late,,late

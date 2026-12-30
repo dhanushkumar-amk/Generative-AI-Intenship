@@ -1,0 +1,3 @@
+template_id,ai_raw,final,notes
+EX-01,Heavy rain! Your {time} boat from {ghat} may be cancelled or {minutes} min late.,Heavy rain: the {time} ferry from {ghat} is {minutes} min late.,"AI added 'cancelled', which is not true, and wrote boat for ferry. Removed both and the exclamation mark."
+EX-02,Payment successful. Kindly present this SMS at the ghat before {time}. Booking: {hold_code}.,Hold {hold_code} is paid. Show this message at the jetty before {time}.,"AI changed jetty to ghat (wrong place) and hold to booking, and the text was too long. Fixed all three."
