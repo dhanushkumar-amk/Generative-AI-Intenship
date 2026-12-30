@@ -1,0 +1,12 @@
+template_or_term,file,problem,why_it_matters,your_fix
+DLY-02 (row 42),source/sms_templates_en.csv,Duplicate template_id DLY-02 used for a heavy-rain delay alert.,Duplicate IDs break tracking and cause the QA checker to fail.,Renamed the second DLY-02 row to DLY-05 so both fog and heavy-rain alerts are kept.
+SUS-03,source/sms_templates_en.csv,"Text says only 'It has been cancelled. Sorry.' with no time, ghat, or next step.",Passengers cannot tell which ferry was cancelled or what to do next.,Rewrote using the note to include {time}, {ghat}, and 'Please take the next ferry.'
+RST-03,source/sms_templates_en.csv,Uses 'pier' instead of the standard term 'jetty'.,Mixing 'pier' and 'jetty' confuses passengers looking at Jetty 1 / Jetty 2 signs.,Changed 'new pier' to 'new jetty'.
+HLD-04,source/sms_templates_en.csv,Says 'Show this SMS at the jetty' even though the text is an app notification.,Channel mismatch confuses users reading inside the app.,Changed 'SMS' to 'message'.
+LST-02,source/sms_templates_en.csv,Says 'send you an SMS' even though alerts are sent in the app.,Channel mismatch contradicts style guide rule 7.,Changed 'SMS' to 'message'.
+SAF-01,source/sms_templates_en.csv,Contains warning emoji ⚠️ in source text.,Violates style guide rule 5; some phones cannot display emojis and screen readers read them aloud.,Removed the ⚠️ emoji from SAF-01.
+SVC-01,source/sms_templates_en.csv,Placeholder typo {ghat_nmae} instead of {ghat}.,Template engine will fail to substitute the ghat name and QA checker rejects unknown placeholders.,Fixed {ghat_nmae} to {ghat}.
+SVC-02,source/sms_templates_en.csv,Missing closing brace in {time.,Broken placeholder fails template rendering and QA checker.,Fixed {time to {time}.
+SVC-03,source/sms_templates_en.csv,"Asks passengers to 'Reply 1 (good), 2 (okay) or 3 (poor)'.",Passengers cannot reply to app notifications (style guide rule 7).,Rewrote as 'Rate your trip today in the app: 1 (good), 2 (okay) or 3 (poor).'
+jetty (row 33),source/glossary.csv,Duplicate entry for 'jetty' suggesting 'pier' while row 6 suggests 'jetty'.,Conflicting terms cause inconsistent boarding instructions.,Removed the duplicate row and kept 'jetty|jetties' everywhere.
+Life jacket  (row 34),source/glossary.csv,Duplicate entry with capital L, trailing space, and conflicting target 'safety vest'.,Trailing spaces and duplicate terms break automated glossary checks and confuse writers.,Removed the duplicate row and kept 'life jacket|life jackets'.

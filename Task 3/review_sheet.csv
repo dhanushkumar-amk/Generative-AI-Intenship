@@ -1,0 +1,42 @@
+template_id,ai_error_category,severity,what_you_changed,read_back,meaning_match
+DLY-01,none,none,Tightened wording slightly for filled-in ghat name.,"A ferry on a specific route from a ghat is delayed by a given number of minutes due to fog, at an unspecified time; the passenger must not stated.",yes
+DLY-02,accuracy,major,Restored 'up to' and added 'Plan time.' action prompt.,"Due to fog, ferries before a specified time on a date may be late by up to a given number of minutes, everywhere/unspecified; the passenger must plan time.",yes
+DLY-03,style,minor,Restored 'now' and shortened filler words.,"A specified vessel is late, causing a ferry from a ghat originally scheduled for a given time to leave at a new time; the passenger must not stated.",yes
+DLY-04,clarity,minor,Restored 'back' and replaced formal 'Departure' with 'Leaves'.,,
+DLY-05,accuracy,major,Restored 'up to' so {minutes} is not read as a fixed delay.,,
+SUS-01,accuracy,major,Restored missing action 'Use another route.' and kept 'no ferries'.,Ferries on a specific route are suspended on a date due to river cleaning; the passenger must use another route.,yes
+SUS-02,accuracy,minor,Restored 'today' and tightened ticket instruction.,A ferry from a ghat at a specified time is cancelled today; the passenger must use their ticket on the next ferry.,yes
+SUS-03,accuracy,minor,Restored 'today' and trimmed 'Please'.,,
+SUS-04,clarity,minor,Restored 'return' in 'Plan return early.',Ferries from a ghat stop at a specified time today due to a fair crowd; the passenger must plan their return early.,yes
+SUS-05,terminology,minor,Replaced 'Service' with glossary term 'ferries'.,,
+RST-01,clarity,minor,Replaced passive 'not carried' with plain 'No two-wheelers'.,"Due to low water at a ghat, two-wheelers are restricted on a specific route until a given date; the passenger must not stated.",yes
+RST-02,none,none,Removed filler words for shorter display.,,
+RST-03,none,none,Removed 'Please' for crisp action-first phrasing.,,
+HLD-01,length,major,Shortened from 92 chars to 70 chars while keeping all placeholders and 30 min.,A hold for a given number of seats on a specific time and ghat ferry was placed with a hold code; the passenger must pay in 30 minutes.,yes
+HLD-02,none,none,Trimmed wording from 79 chars to 70 chars.,A hold with a given code ends in 10 minutes at an unspecified place and time; the passenger must pay at the ticket counter or via UPI to keep it.,yes
+HLD-03,none,none,Minor punctuation and spacing tightening.,,
+HLD-04,none,none,"Removed filler words ('is', 'the').",,
+HLD-05,style,minor,"Removed 'Sorry,' and repeated 'ferry'.",,
+PAS-01,none,none,"Removed filler words ('Your', 'on', 'it').",,
+PAS-02,style,minor,Changed 'till' to 'until' and shortened 'Amount paid:' to 'Paid:'.,,
+PAS-03,length,major,"Shortened from 86 chars to 74 chars while keeping 'monthly pass', 'valid college ID', and 'ticket counter'.",,
+PAS-04,terminology,minor,Removed 'Senior citizens' and kept plain '60+' per glossary.,,
+FAR-01,length,major,Shortened from 92 chars to 77 chars and replaced 'senior' with '60+'.,,
+FAR-02,terminology,minor,Changed 'counter' to exact glossary term 'ticket counter'.,,
+FAR-03,length,minor,Shortened from 83 chars to 64 chars using plain 'No student discount'.,,
+FAR-04,clarity,minor,Simplified 'night extra fee of ₹5 applies' to 'Extra ₹5'.,,
+LST-01,length,major,Shortened from 91 chars to 67 chars so longest vessel+ghat fits under 100.,,
+LST-02,length,major,Shortened from 86 chars to 69 chars while keeping all facts and 'message'.,,
+LST-03,length,minor,Shortened from 81 chars to 68 chars.,,
+TMT-01,none,none,"Removed filler words ('The', 'on').",,
+TMT-02,none,none,Added colon after date for faster scanning.,,
+TMT-03,clarity,minor,Reordered to lead with restriction ('Sundays: no ferries...').,,
+TMT-04,style,minor,Changed 'run to' to plain 'use'.,,
+SAF-01,accuracy,minor,Restored safety timing 'while ferry moves'.,"Due to high water today at an unspecified place and time, there are safety precautions; the passenger must wear a life jacket and stay seated while the ferry moves.",yes
+SAF-02,clarity,minor,Restored 'must' for clear safety instruction.,,
+SAF-03,style,minor,Rewrote 'Do not stand near' as direct 'Stay back from'.,,
+SAF-04,style,minor,Replaced 'switch off' with shorter 'turn off'.,,
+SVC-01,length,major,"Shortened from 85 chars to 73 chars while keeping place, date, and action.",,
+SVC-02,clarity,minor,Replaced idiom 'is down' with plain 'not working'.,,
+SVC-03,style,minor,Made rating scale consistent with parentheses.,,
+SVC-04,none,none,"Removed filler words ('Our', 'from').",,

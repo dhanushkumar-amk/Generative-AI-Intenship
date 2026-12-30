@@ -1,0 +1,32 @@
+term,type,rule,applies_to,suggestion,note,target
+Jalrekha,brand,leave_out,,,The phone shows the name of the app above every notification.,
+UPI,payment,keep,,UPI,Passengers know this name.,UPI
+college ID,noun,keep,,college ID,Students know this name.,college ID
+ferry,noun,same,,ferry,One word everywhere. Not boat or ship. {vessel} is the name of one ferry.,ferry|ferries
+jetty,noun,same,,jetty,Merged duplicate row ('pier' removed). Signboards say Jetty 1 / Jetty 2.,jetty|jetties
+ghat,noun,same,,ghat,The riverside landing. Ghat names come from placeholders.,ghat|ghats
+ticket counter,noun,same,,ticket counter,Not ticket office or booking window.,ticket counter|ticket counters
+monthly pass,noun,same,pass,monthly pass,Travel pass valid for one month.,monthly pass|monthly passes
+hold,noun,same,hold,hold,Seats kept for a short time until you pay. It is not a booking yet.,hold|holds
+fog,noun,same,,fog,,fog
+low water,noun,same,,low water,River level too low for the ramp.,low water
+two-wheeler,noun,same,,two-wheeler,Scooters and motorbikes. Bicycles are separate.,two-wheeler|two-wheelers
+bicycle,noun,same,,bicycle,,bicycle|bicycles
+life jacket,noun,same,,life jacket,Removed duplicate row 'Life jacket ' (extra space and 'safety vest').,life jacket|life jackets
+railing,noun,same,,railing,,railing|railings
+fare,noun,same,,fare,,fare|fares
+helpline,noun,same,,helpline,,helpline
+timetable,noun,same,,timetable,,timetable
+holiday,noun,same,,holiday,,holiday|holidays
+cancelled,status,same,,cancelled,One ferry will not run.,cancelled
+suspended,status,plain,,cancelled,A whole route has no ferries for some time.,cancelled|stopped|no ferries
+delayed,status,plain,,late,,late
+expire,verb,plain,,end,,end|ends|ended
+SMS,channel,plain,,message,"People read this text in the app, not as an SMS.",message|app notification|notice
+dredging,noun,plain,,river cleaning,Removing mud from the river bed.,river cleaning
+gangway,noun,plain,,walkway,The way from the jetty to the ferry.,walkway
+crew,noun,plain,,staff,Ferry staff on board.,staff
+student concession,noun,plain,,student discount,,student discount
+senior citizen,noun,plain,,60+,Aged 60 or over.,60+|over 60|senior
+surcharge,noun,plain,,extra,Money you pay on top of the fare.,extra|extra fee
+crowd control,noun,plain,,crowd,,crowd|large crowd|crowds
